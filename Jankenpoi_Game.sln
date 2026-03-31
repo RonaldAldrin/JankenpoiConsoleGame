@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35806.99
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Jankenpoi_Server", "Jankenpoi_Server\Jankenpoi_Server.csproj", "{B94F7F5F-6FB9-4B03-A835-EFD80149DA61}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Jankenpoi_Client", "Jankenpoi_Client\Jankenpoi_Client.csproj", "{9A731168-2703-4C74-AECF-FFC2A1BE2AD4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B94F7F5F-6FB9-4B03-A835-EFD80149DA61}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B94F7F5F-6FB9-4B03-A835-EFD80149DA61}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B94F7F5F-6FB9-4B03-A835-EFD80149DA61}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B94F7F5F-6FB9-4B03-A835-EFD80149DA61}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9A731168-2703-4C74-AECF-FFC2A1BE2AD4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9A731168-2703-4C74-AECF-FFC2A1BE2AD4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9A731168-2703-4C74-AECF-FFC2A1BE2AD4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9A731168-2703-4C74-AECF-FFC2A1BE2AD4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {858BB3F0-53C3-461F-B8EF-B758330DEFF6}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,14 @@
+F:\CSharpTest\Jankenpoi\Jankenpoi_Game\Jankenpoi_Client\bin\Debug\net8.0\Jankenpoi_Client.exe
+F:\CSharpTest\Jankenpoi\Jankenpoi_Game\Jankenpoi_Client\bin\Debug\net8.0\Jankenpoi_Client.deps.json
+F:\CSharpTest\Jankenpoi\Jankenpoi_Game\Jankenpoi_Client\bin\Debug\net8.0\Jankenpoi_Client.runtimeconfig.json
+F:\CSharpTest\Jankenpoi\Jankenpoi_Game\Jankenpoi_Client\bin\Debug\net8.0\Jankenpoi_Client.dll
+F:\CSharpTest\Jankenpoi\Jankenpoi_Game\Jankenpoi_Client\bin\Debug\net8.0\Jankenpoi_Client.pdb
+F:\CSharpTest\Jankenpoi\Jankenpoi_Game\Jankenpoi_Client\obj\Debug\net8.0\Jankenpoi_Client.GeneratedMSBuildEditorConfig.editorconfig
+F:\CSharpTest\Jankenpoi\Jankenpoi_Game\Jankenpoi_Client\obj\Debug\net8.0\Jankenpoi_Client.AssemblyInfoInputs.cache
+F:\CSharpTest\Jankenpoi\Jankenpoi_Game\Jankenpoi_Client\obj\Debug\net8.0\Jankenpoi_Client.AssemblyInfo.cs
+F:\CSharpTest\Jankenpoi\Jankenpoi_Game\Jankenpoi_Client\obj\Debug\net8.0\Jankenpoi_Client.csproj.CoreCompileInputs.cache
+F:\CSharpTest\Jankenpoi\Jankenpoi_Game\Jankenpoi_Client\obj\Debug\net8.0\Jankenpoi_Client.dll
+F:\CSharpTest\Jankenpoi\Jankenpoi_Game\Jankenpoi_Client\obj\Debug\net8.0\refint\Jankenpoi_Client.dll
+F:\CSharpTest\Jankenpoi\Jankenpoi_Game\Jankenpoi_Client\obj\Debug\net8.0\Jankenpoi_Client.pdb
+F:\CSharpTest\Jankenpoi\Jankenpoi_Game\Jankenpoi_Client\obj\Debug\net8.0\Jankenpoi_Client.genruntimeconfig.cache
+F:\CSharpTest\Jankenpoi\Jankenpoi_Game\Jankenpoi_Client\obj\Debug\net8.0\ref\Jankenpoi_Client.dll

@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\CSharpTest\\Jankenpoi\\Jankenpoi_Game\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B94F7F5F-6FB9-4B03-A835-EFD80149DA61}|Jankenpoi_Server\\Jankenpoi_Server.csproj|f:\\csharptest\\jankenpoi\\jankenpoi_game\\jankenpoi_server\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B94F7F5F-6FB9-4B03-A835-EFD80149DA61}|Jankenpoi_Server\\Jankenpoi_Server.csproj|solutionrelative:jankenpoi_server\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B94F7F5F-6FB9-4B03-A835-EFD80149DA61}|Jankenpoi_Server\\Jankenpoi_Server.csproj|f:\\csharptest\\jankenpoi\\jankenpoi_game\\jankenpoi_server\\websocketserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B94F7F5F-6FB9-4B03-A835-EFD80149DA61}|Jankenpoi_Server\\Jankenpoi_Server.csproj|solutionrelative:jankenpoi_server\\websocketserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A731168-2703-4C74-AECF-FFC2A1BE2AD4}|Jankenpoi_Client\\Jankenpoi_Client.csproj|f:\\csharptest\\jankenpoi\\jankenpoi_game\\jankenpoi_client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A731168-2703-4C74-AECF-FFC2A1BE2AD4}|Jankenpoi_Client\\Jankenpoi_Client.csproj|solutionrelative:jankenpoi_client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B94F7F5F-6FB9-4B03-A835-EFD80149DA61}|Jankenpoi_Server\\Jankenpoi_Server.csproj|f:\\csharptest\\jankenpoi\\jankenpoi_game\\jankenpoi_server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B94F7F5F-6FB9-4B03-A835-EFD80149DA61}|Jankenpoi_Server\\Jankenpoi_Server.csproj|solutionrelative:jankenpoi_server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B94F7F5F-6FB9-4B03-A835-EFD80149DA61}|Jankenpoi_Server\\Jankenpoi_Server.csproj|f:\\csharptest\\jankenpoi\\jankenpoi_game\\jankenpoi_server\\gamegrid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B94F7F5F-6FB9-4B03-A835-EFD80149DA61}|Jankenpoi_Server\\Jankenpoi_Server.csproj|solutionrelative:jankenpoi_server\\gamegrid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "WebSocketServer.cs",
+              "DocumentMoniker": "F:\\CSharpTest\\Jankenpoi\\Jankenpoi_Game\\Jankenpoi_Server\\WebSocketServer.cs",
+              "RelativeDocumentMoniker": "Jankenpoi_Server\\WebSocketServer.cs",
+              "ToolTip": "F:\\CSharpTest\\Jankenpoi\\Jankenpoi_Game\\Jankenpoi_Server\\WebSocketServer.cs",
+              "RelativeToolTip": "Jankenpoi_Server\\WebSocketServer.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAawDgAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T04:58:08.26Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GameManager.cs",
+              "DocumentMoniker": "F:\\CSharpTest\\Jankenpoi\\Jankenpoi_Game\\Jankenpoi_Server\\GameManager.cs",
+              "RelativeDocumentMoniker": "Jankenpoi_Server\\GameManager.cs",
+              "ToolTip": "F:\\CSharpTest\\Jankenpoi\\Jankenpoi_Game\\Jankenpoi_Server\\GameManager.cs",
+              "RelativeToolTip": "Jankenpoi_Server\\GameManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T05:43:47.932Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GameGrid.cs",
+              "DocumentMoniker": "F:\\CSharpTest\\Jankenpoi\\Jankenpoi_Game\\Jankenpoi_Server\\GameGrid.cs",
+              "RelativeDocumentMoniker": "Jankenpoi_Server\\GameGrid.cs",
+              "ToolTip": "F:\\CSharpTest\\Jankenpoi\\Jankenpoi_Game\\Jankenpoi_Server\\GameGrid.cs",
+              "RelativeToolTip": "Jankenpoi_Server\\GameGrid.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJkAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T05:29:32.131Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\CSharpTest\\Jankenpoi\\Jankenpoi_Game\\Jankenpoi_Client\\Program.cs",
+              "RelativeDocumentMoniker": "Jankenpoi_Client\\Program.cs",
+              "ToolTip": "F:\\CSharpTest\\Jankenpoi\\Jankenpoi_Game\\Jankenpoi_Client\\Program.cs",
+              "RelativeToolTip": "Jankenpoi_Client\\Program.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAAAEEAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T06:21:54.998Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\CSharpTest\\Jankenpoi\\Jankenpoi_Game\\Jankenpoi_Server\\Program.cs",
+              "RelativeDocumentMoniker": "Jankenpoi_Server\\Program.cs",
+              "ToolTip": "F:\\CSharpTest\\Jankenpoi\\Jankenpoi_Game\\Jankenpoi_Server\\Program.cs",
+              "RelativeToolTip": "Jankenpoi_Server\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T06:19:30.745Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
